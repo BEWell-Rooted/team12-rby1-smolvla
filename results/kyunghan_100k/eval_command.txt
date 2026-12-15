@@ -1,0 +1,29 @@
+# 402/500 결과(results.json)를 만든 평가 명령 원문
+#
+# 실행 위치: /home/share/lightwheel_rby1_transfer (수업 레포 main, commit 6e869d5, vla_lab/ 변경 없음)
+# 환경 변수: RBY1_PYTHON=/home/share/anaconda3/envs/lerobot-arena/bin/python  HF_HUB_OFFLINE=1
+#            R=/home/share/vla_lab_runs  M=$R/smolvla_t1_t10_frozen_100k
+#
+# 10개 task를 --tasks 로 셋으로 나눠 같은 GPU에서 동시에 돌렸다. 출력 폴더는 하나($R/eval_frozen_100k)다.
+# --seeds-dir, --horizons, --device 는 쓰지 않았고 추론 설정은 기본값이다(chunk 50, n_action_steps 50).
+# 공개 seed 100000~100049, task당 50회.
+
+# 묶음 A (2026-12-12 00:44 ~ 06:01 KST): T9, T6, T4
+./vla_lab/eval_smolvla.sh --policy-path $M/checkpoints/last/pretrained_model --output $R/eval_frozen_100k --tasks "T9 T6 T4" > $R/eval_frozen_100k_A.log 2>&1
+
+# 묶음 B (2026-12-12 00:45 ~ 05:04 KST): T10, T7, T1
+./vla_lab/eval_smolvla.sh --policy-path $M/checkpoints/last/pretrained_model --output $R/eval_frozen_100k --tasks "T10 T7 T1" > $R/eval_frozen_100k_B.log 2>&1
+
+# 묶음 C (2026-12-12 00:50 ~ 06:57 KST): T5, T3, T2, T8
+./vla_lab/eval_smolvla.sh --policy-path $M/checkpoints/last/pretrained_model --output $R/eval_frozen_100k --tasks "T5 T3 T2 T8" > $R/eval_frozen_100k_C.log 2>&1
+
+# 묶음 C는 위와 같은 명령을 00:45에 처음 실행했을 때 시작 단계에서 CUDA out of memory 로 죽었다
+# (평가 셋과 다른 측정 하나가 동시에 시작됨). 에피소드는 하나도 돌지 않았다. 빈 T5 폴더를 지우고
+# 00:50에 같은 명령으로 다시 실행한 것이 위의 묶음 C다.
+
+# results.json 은 eval_smolvla.sh 가 끝날 때 부르는 eval_summary.py 가 만든다. 묶음이 셋이라 마지막에
+# 한 번 더 실행해 10개 task를 모았다.
+./run_python.sh vla_lab/scripts/eval_summary.py --output /home/share/vla_lab_runs/eval_frozen_100k
+
+# failure_analysis.json
+./run_python.sh vla_lab/scripts/failure_analysis.py --eval /home/share/vla_lab_runs/eval_frozen_100k

@@ -1,0 +1,15 @@
+GPU: NVIDIA RTX 5000 Ada Generation Laptop GPU, 16376 MiB
+NVIDIA driver: 580.196.07 (2026-12-05 설치, 평가 때와 같음)
+CPU: 13th Gen Intel(R) Core(TM) i7-13850HX
+RAM: 31 GB
+OS: Ubuntu 22.04.5 LTS, kernel 6.8.0-149-generic
+Environment: conda lerobot-arena (torch 2.7.0+cu128, lerobot 0.4.3)
+Course repo: lightwheel_rby1_transfer main, commit 6e869d5 (vla_lab/ 변경 없음)
+
+Evaluation date: 2026-12-12 00:44 ~ 06:57 KST (Asia/Seoul)
+Evaluation: 3 processes in parallel on this one GPU (see eval_command.txt)
+Sum of per-task wall time: 939.1 min (results.json eval_minutes)
+Evaluation VRAM: 프로세스당 약 4.6~4.9 GB (nvidia-smi로 본 값, 파일로 남긴 기록은 없음)
+
+Training: same PC, 2026-12-11 13:00 ~ 2026-12-12 00:44 KST (11 h 44 min)
+Training peak VRAM: 6684 MiB (vram_monitor.py, nvidia-smi per process)
