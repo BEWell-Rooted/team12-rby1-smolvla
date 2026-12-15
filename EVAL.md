@@ -5,10 +5,13 @@
 - 평가 코드: 수업 레포 `lightwheel_rby1_transfer`의 원본 `eval_smolvla.sh` 그대로. 추가 패키지와 코드 변경이 필요 없다.
 - 추론 설정: 기본값 (바꾼 인자 없음)
 
-## 1) 최종 모델 내려받기 (`pretrained_model` 폴더 하나)
+## 1) 최종 모델 내려받기 (`pretrained_model` 폴더 하나, Git LFS)
 
 ```bash
-<TODO: 내려받기 명령 한 줄 — models/README.md 의 가중치 주소 확정 뒤 채움>
+git lfs install
+git clone https://github.com/BEWell-Rooted/team12-rby1-smolvla.git
+# 최종 모델 폴더: team12-rby1-smolvla/models/<TODO: 최종 모델 폴더>/pretrained_model
+md5sum team12-rby1-smolvla/models/<TODO>/pretrained_model/model.safetensors   # <TODO: md5> 와 같아야 함
 ```
 
 ## 2) 평가 (공개 seed 100000~100049, task당 50회)
@@ -16,7 +19,7 @@
 ```bash
 cd ~/lightwheel_rby1_transfer
 ./vla_lab/eval_smolvla.sh \
-    --policy-path <내려받은 폴더>/pretrained_model \
+    --policy-path <clone 위치>/team12-rby1-smolvla/models/<TODO: 최종 모델 폴더>/pretrained_model \
     --output ~/vla_lab_runs/eval_team12
 ```
 

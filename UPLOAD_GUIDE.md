@@ -4,38 +4,42 @@
 
 | 사람 | 브랜치 | 올릴 폴더 | 무엇 |
 | --- | --- | --- | --- |
-| 경한 | `kyunghan` | `models/kyunghan_100k/`, `results/kyunghan_100k/` | 10만 step 모델(402/500): 최종 제출 후보라 **가중치 주소와 md5가 꼭 필요** |
-| 준성 | `junsung` | `models/junsung_fp32/`, `results/junsung_fp32/` | FP32 2.5만 step(321/500): 바꾼 코드와 평가 결과. 가중치는 있으면 |
+| 경한 | `kyunghan` | `models/kyunghan_100k/`, `results/kyunghan_100k/` | 10만 step 모델(402/500): 최종 제출 후보라 **가중치(`pretrained_model` 폴더 통째로)가 꼭 필요** |
+| 준성 | `junsung` | `models/junsung_fp32/`, `results/junsung_fp32/` | FP32 2.5만 step(321/500): 바꾼 코드, 평가 결과, 가중치 |
 
 두 사람이 서로 다른 폴더에만 파일을 만들면 충돌이 나지 않습니다. 루트 `README.md`와 `models/README.md` 표는 형근이 합친 뒤 고칩니다.
 
 ## 1. 브랜치 만들기와 올리기
 
 ```bash
+git lfs install                   # git-lfs 가 없으면 먼저 설치 (sudo apt install git-lfs)
 git clone https://github.com/BEWell-Rooted/team12-rby1-smolvla.git
 cd team12-rby1-smolvla
 git checkout -b kyunghan          # 준성: git checkout -b junsung
 # 아래 2~4의 파일을 자기 폴더에 넣는다
 git add models/kyunghan_100k results/kyunghan_100k      # 준성: models/junsung_fp32 results/junsung_fp32
-git commit -m "kyunghan 100k: weights link, md5, train config, eval results"
+git lfs status                    # model.safetensors 가 "LFS" 로 잡혔는지 확인
+git commit -m "kyunghan 100k: weights (LFS), md5, train config, eval results"
 git push -u origin kyunghan
 gh pr create --base main --fill   # 또는 GitHub 웹에서 "Compare & pull request"
 ```
 
-## 2. 가중치 (레포 밖) → `models/<이름>/README.md`에 주소
+## 2. 가중치 → `models/<이름>/pretrained_model/` (Git LFS)
 
-GitHub는 100MB가 넘는 파일을 받지 않습니다. 그래서 `checkpoints/last/pretrained_model` 폴더(약 865MB)는 아래 중 한 곳에 올립니다.
+`checkpoints/last/pretrained_model` 폴더(약 865MB)를 **통째로** `models/<이름>/pretrained_model/`에 복사합니다. 레포에 `.gitattributes`가 이미 있어서 `models/` 아래의 `*.safetensors`는 자동으로 Git LFS로 올라갑니다. 따로 `git lfs track`을 할 필요는 없습니다.
 
-- **Hugging Face 모델 레포 (권장)**: 본인 계정에 레포를 만들어 폴더 내용을 그대로 올립니다. 채점자가 받을 수 있게 public으로 둡니다.
-  ```bash
-  huggingface-cli upload <HF아이디>/team12-smolvla-100k <...>/checkpoints/last/pretrained_model .
-  ```
-- **Google Drive**: 폴더를 zip으로 묶어 올리고 "링크가 있는 모든 사용자" 보기 권한으로 둡니다.
+```bash
+cp -r <...>/checkpoints/last/pretrained_model models/kyunghan_100k/
+md5sum models/kyunghan_100k/pretrained_model/model.safetensors
+```
+
+- push가 900MB라 몇 분 걸립니다.
+- `git lfs status`에서 `model.safetensors`가 LFS로 안 잡히면 push하지 말고 알려 주세요. 그대로 올리면 GitHub가 100MB 넘는 파일이라 거절합니다.
 
 ## 3. `models/<이름>/` 에 넣을 것
 
+- `pretrained_model/`: 위 2번의 가중치 폴더
 - `README.md`: 아래 항목을 적습니다.
-  - 가중치 주소
   - `model.safetensors`의 md5 (`md5sum <...>/pretrained_model/model.safetensors`)
   - 실제로 친 학습 명령 한 줄 (원본 `train_smolvla.sh`에서 바꾼 인자 전부)
   - 학습한 PC (GPU, 학습 시간)
@@ -52,7 +56,7 @@ GitHub는 100MB가 넘는 파일을 받지 않습니다. 그래서 `checkpoints/
 - `eval_command.txt`: 실제로 친 평가 명령 그대로
 - `machine.txt`: GPU, 드라이버, 평가 날짜
 
-영상(mp4), npz, 가중치 파일은 올리지 않습니다. `.gitignore`가 막습니다.
+영상(mp4), npz, `checkpoints/` 폴더는 올리지 않습니다. `.gitignore`가 막습니다. 가중치는 `models/<이름>/pretrained_model/`에만 둡니다.
 
 ## 확인 부탁
 

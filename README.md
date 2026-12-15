@@ -19,7 +19,7 @@ RB-Y1 양팔 로봇의 10개 조작 과제(T1~T10)에서 SmolVLA 정책의 성�
 | 항목 | 값 |
 | --- | --- |
 | 조건 | `<TODO: 경한 10만 step / W / P 중 하나>` |
-| 가중치 | `<TODO: 주소>` ([`models/README.md`](models/README.md)) |
+| 가중치 | `models/<TODO>/pretrained_model/` (Git LFS, [`models/README.md`](models/README.md)) |
 | `model.safetensors` md5 | `<TODO>` |
 | 평가 명령 | [`EVAL.md`](EVAL.md) (수업 레포의 원본 `./vla_lab/eval_smolvla.sh`, 추론 설정 기본값) |
 
@@ -95,7 +95,7 @@ OUT=<폴더> DATASET_ROOT=<병합 폴더> training/train_variant.sh --foresight-
 | 폴더 | 내용 |
 | --- | --- |
 | [`EVAL.md`](EVAL.md) | 최종 모델 내려받기와 평가 명령 |
-| [`models/`](models/README.md) | 가중치 위치, md5, 학습 명령 |
+| [`models/`](models/README.md) | 가중치(Git LFS), md5, 학습 명령 |
 | [`results/`](results/README.md) | 조건별 평가 결과 원본 |
 | [`training/`](training/) | W·P 변형 학습 스크립트 |
 | [`lw_changes/`](lw_changes/README.md) | 수업 레포 변경분 (패치와 파일 사본) |

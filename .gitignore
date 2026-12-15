@@ -1,8 +1,7 @@
-*.safetensors
+# 가중치는 models/<이름>/pretrained_model/ 아래에만, Git LFS 로 올린다 (.gitattributes)
 *.bin
 *.pt
 *.pth
 *.mp4
 *.npz
 checkpoints/
-pretrained_model/
