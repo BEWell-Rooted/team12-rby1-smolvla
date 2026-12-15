@@ -1,0 +1,8 @@
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.mp4
+*.npz
+checkpoints/
+pretrained_model/
