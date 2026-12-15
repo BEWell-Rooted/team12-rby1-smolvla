@@ -2,4 +2,4 @@ dell05: NVIDIA GeForce RTX 3090 ×4, driver 580.196.07, RAM 125 GB. GPU당 평�
 DGX Spark 1~3호기: NVIDIA GB10 (aarch64, 통합 메모리 121 GB), driver 580.178.04. 기기당 task 3~4개 동시.
 평가 날짜: 2026-12-15 (KST)
 평가 VRAM: 프로세스당 약 4.9 GB (dell05 nvidia-smi, 평가 중 측정). 학습(RTX 6000) 최대 reserved 6.10 GB, 상한 7.5 GB.
-학습: 2026-12-14 19:50 ~ 12-15 11:52 KST, RTX 6000 (W·P 동시 실행).
+학습: 2026-12-14 19:37 ~ 12-15 11:52 KST, RTX 6000 (W·P 동시 실행).
