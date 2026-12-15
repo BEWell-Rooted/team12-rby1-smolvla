@@ -1,0 +1,16 @@
+GPU: NVIDIA GeForce RTX 3080, 12288 MB (12 GiB)
+NVIDIA driver during evaluation: 580.173.02
+CPU: 13th Gen Intel(R) Core(TM) i7-13700K
+OS: Ubuntu 22.04.1 LTS; kernel 6.8.0-138-generic (evaluation log)
+Memory: 63983 MB (evaluation log)
+Environment: lerobot-arena
+Evaluation start: 2026-12-14 22:37:09 KST (Asia/Seoul, UTC+09:00)
+Evaluation end: 2026-12-15 10:25:37 KST (Asia/Seoul, UTC+09:00)
+Evaluation wall seconds including startup: 42506.312357378
+Evaluation peak monitored VRAM: 5454 MiB
+Training monitor start: 2026-12-13 15:26:05 KST
+Training monitor end: 2026-12-13 18:30:14 KST
+Training wall seconds from audit: 11046.132369075
+Training peak monitored VRAM: 7370 MiB
+Sources: T1.full.log hardware block (machine_log_excerpt.txt), training/evaluation VRAM CSV timestamps, precision audit JSON.
+Training GPU: same local PC; training log records total GPU memory 11.6 GB but does not separately print the GPU model.

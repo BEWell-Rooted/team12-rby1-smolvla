@@ -1,0 +1,17 @@
+{
+  "task": "T3",
+  "attempts": 58,
+  "saved": 50,
+  "oracle_success_rate": 0.8621,
+  "seeds": [
+    9,
+    69
+  ],
+  "failures_by_stage": {
+    "hold": 8
+  },
+  "mean_seconds_saved": 22.71,
+  "wall_minutes_this_run": 10.0,
+  "output": "/home/muzin/datasets/vla_lab/T3/oracle",
+  "raw": "/home/muzin/datasets/vla_lab/T3/oracle_raw"
+}

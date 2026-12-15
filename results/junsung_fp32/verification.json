@@ -1,0 +1,158 @@
+{
+  "checked_at": "2026-12-15",
+  "source": "/home/muzin/vla_lab_runs/precision_fp32_b16_20261213/eval_fp32_all10_50ep",
+  "total_successes": 321,
+  "total_episodes": 500,
+  "success_rate": 0.642,
+  "loader": "smolvla_precision_support.py: install_loader / restore_saved_dtypes",
+  "original_eval_shell_used": false,
+  "original_loader_result_available_for_this_checkpoint": false,
+  "seeds_dir_override": false,
+  "horizons_override": false,
+  "device_override": false,
+  "n_action_steps_explicitly_set": 50,
+  "n_action_steps_matches_checkpoint_default": true,
+  "num_steps_from_checkpoint": 10,
+  "tasks": [
+    {
+      "task": "T1",
+      "episodes": 50,
+      "successes": 45,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 542,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T2",
+      "episodes": 50,
+      "successes": 33,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 528,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T3",
+      "episodes": 50,
+      "successes": 6,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 760,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T4",
+      "episodes": 50,
+      "successes": 39,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 516,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T5",
+      "episodes": 50,
+      "successes": 48,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 812,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T6",
+      "episodes": 50,
+      "successes": 50,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 428,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T7",
+      "episodes": 50,
+      "successes": 8,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 1254,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T8",
+      "episodes": 50,
+      "successes": 39,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 594,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T9",
+      "episodes": 50,
+      "successes": 31,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 1044,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    },
+    {
+      "task": "T10",
+      "episodes": 50,
+      "successes": 22,
+      "seed_range": [
+        100000,
+        100049
+      ],
+      "default_seeds_match": true,
+      "horizon_steps": 1296,
+      "default_horizon_matches": true,
+      "checkpoint_matches": true,
+      "fp32_loader_confirmed_in_log": true
+    }
+  ]
+}

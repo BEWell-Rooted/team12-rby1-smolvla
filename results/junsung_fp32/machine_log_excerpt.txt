@@ -1,0 +1,19 @@
+# 원본: /home/muzin/vla_lab_runs/precision_fp32_b16_20261213/eval_fp32_all10_50ep/T1.full.log
+| Driver Version: 580.173.02    | Graphics API: Vulkan
+|=============================================================================================|
+| GPU | Name                             | Active | LDA | GPU Memory | Vendor-ID | LUID       |
+|     |                                  |        |     |            | Device-ID | UUID       |
+|     |                                  |        |     |            | Bus-ID    |            |
+|---------------------------------------------------------------------------------------------|
+| 0   | NVIDIA GeForce RTX 3080          | Yes: 0 |     | 12288   MB | 10de      | 0          |
+|     |                                  |        |     |            | 220a      | 08232628.. |
+|     |                                  |        |     |            | 1         |            |
+|=============================================================================================|
+| OS: 22.04.1 LTS (Jammy Jellyfish) ubuntu, Version: 22.04.1, Kernel: 6.8.0-138-generic
+| XServer Vendor: The X.Org Foundation, XServer Version: 12101004 (1.21.1.4)
+| Processor: 13th Gen Intel(R) Core(TM) i7-13700K
+| Bare Metal Cores: 16 | Bare Metal Logical Cores: 32
+| Available Cores:  24
+|---------------------------------------------------------------------------------------------|
+| Total Memory (MB): 63983 | Free Memory: 58206
+| Total Page/Swap (MB): 0 | Free Page/Swap: 0

@@ -1,0 +1,15 @@
+{
+  "task": "T7",
+  "attempts": 50,
+  "saved": 50,
+  "oracle_success_rate": 1.0,
+  "seeds": [
+    0,
+    49
+  ],
+  "failures_by_stage": {},
+  "mean_seconds_saved": 41.27,
+  "wall_minutes_this_run": 50.8,
+  "output": "/home/muzin/datasets/vla_lab/T7/oracle",
+  "raw": "/home/muzin/datasets/vla_lab/T7/oracle_raw"
+}
