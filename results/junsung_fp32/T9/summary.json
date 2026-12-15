@@ -1,0 +1,18 @@
+{
+  "task": "T9",
+  "instruction": "Put the black bowl in the bottom drawer of the cabinet and close it.",
+  "policy_path": "/home/muzin/vla_lab_runs/precision_fp32_b16_20261213/trainable_fp32/checkpoints/025000/pretrained_model",
+  "episodes": 50,
+  "successes": 31,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 1044,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 209.8,
+  "videos": {
+    "success": "T9_success_seed100000.mp4",
+    "failure": "T9_failure_seed100001.mp4"
+  }
+}

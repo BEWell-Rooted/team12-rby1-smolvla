@@ -1,0 +1,19 @@
+{
+  "checkpoint": "/home/muzin/vla_lab_runs/precision_fp32_b16_20261213/trainable_fp32/checkpoints/025000/pretrained_model",
+  "precision": "trainable_fp32",
+  "tasks": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T7",
+    "T8",
+    "T9",
+    "T10"
+  ],
+  "episodes_per_task": 50,
+  "n_action_steps": 50,
+  "wall_seconds_including_startup": 42506.312357378
+}

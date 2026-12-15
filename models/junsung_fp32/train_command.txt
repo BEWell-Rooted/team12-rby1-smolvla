@@ -1,0 +1,14 @@
+# 학습 당시 환경/변수 및 .bash_history에 저장된 명령 원문
+conda activate lerobot-arena
+cd /home/muzin/lightwheel_rby1_transfer
+export HF_HUB_OFFLINE=1
+set -o pipefail
+PREC_HELPER=/home/muzin/IsaacLab_RS/smolvla_precision_support.py
+PREC_RUN=/home/muzin/vla_lab_runs/precision_fp32_b16_20261213
+PREC_DATA=/home/muzin/datasets/vla_lab/merged/RBY1-T1-T10-Oracle
+PREC_BASE=/home/muzin/vla_lab_runs/smolvla_t1_t10/checkpoints/025000/pretrained_model
+
+(   set -euo pipefail;   test ! -e "$PREC_RUN/trainable_fp32"   ./run_python.sh vla_lab/scripts/vram_monitor.py     --out "$PREC_RUN/train_fp32.vram.csv" --     ./run_python.sh "$PREC_HELPER" train       --from-base       --precision trainable_fp32       --match-baseline "$PREC_BASE"       --dataset-root "$PREC_DATA"       --output-dir "$PREC_RUN/trainable_fp32"       --steps 25000       --batch-size 16       --seed 1000       --lr 1e-4       --final-lr 2.5e-6       --warmup-steps 1000       --save-freq 5000       --max-vram-gb 7     2>&1 | tee "$PREC_RUN/train_fp32.log"; )
+
+# 기록용 텍스트: .bash_history가 다중 행의 줄바꿈을 공백으로 저장했습니다.
+# 실제 학습 설정/완료 증거는 train_config.json, trainable_fp32.precision.json, train.log에 있습니다.

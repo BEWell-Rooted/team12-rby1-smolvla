@@ -1,0 +1,17 @@
+{
+  "task": "T10",
+  "attempts": 51,
+  "saved": 50,
+  "oracle_success_rate": 0.9804,
+  "seeds": [
+    0,
+    50
+  ],
+  "failures_by_stage": {
+    "hold": 1
+  },
+  "mean_seconds_saved": 41.46,
+  "wall_minutes_this_run": 51.5,
+  "output": "/home/muzin/datasets/vla_lab/T10/oracle",
+  "raw": "/home/muzin/datasets/vla_lab/T10/oracle_raw"
+}

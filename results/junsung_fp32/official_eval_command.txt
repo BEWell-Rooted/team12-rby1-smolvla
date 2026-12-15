@@ -1,0 +1,6 @@
+# 공식 원본 로더 재평가용 참고 명령. 이번 정리 작업에서 실행하지 않았습니다.
+# 기존 경로와 다른 새 output 폴더를 사용합니다.
+conda activate lerobot-arena
+cd /home/muzin/lightwheel_rby1_transfer
+export HF_HUB_OFFLINE=1
+./vla_lab/eval_smolvla.sh --policy-path '/home/muzin/Desktop/로보틱스시뮬레이션/VLA과제/models/junsung_fp32/pretrained_model' --output /home/muzin/vla_lab_runs/junsung_fp32_official_original_loader

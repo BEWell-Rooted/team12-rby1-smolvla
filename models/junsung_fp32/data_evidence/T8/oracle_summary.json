@@ -1,0 +1,17 @@
+{
+  "task": "T8",
+  "attempts": 51,
+  "saved": 50,
+  "oracle_success_rate": 0.9804,
+  "seeds": [
+    0,
+    50
+  ],
+  "failures_by_stage": {
+    "latched_then_undone": 1
+  },
+  "mean_seconds_saved": 18.83,
+  "wall_minutes_this_run": 27.0,
+  "output": "/home/muzin/datasets/vla_lab/T8/oracle",
+  "raw": "/home/muzin/datasets/vla_lab/T8/oracle_raw"
+}
