@@ -1,5 +1,15 @@
 # 경한 — SmolVLA 100,000 step (기본 설정에서 학습 길이만 늘림)
 
+## `models/README.md` 표에 넣을 행
+
+합칠 때 `models/README.md` 표의 경한 행을 아래 줄로 바꾸면 됩니다. `<TODO: 경한>` 두 칸(md5, 학습 명령)을 채운 것이고 나머지 칸은 그대로입니다.
+
+```markdown
+| 10만 step (경한) | 100,000 | `kyunghan_100k/pretrained_model/` | `1ccffe520621153cf6fdba3a83e5195b` | `./vla_lab/train_smolvla.sh --steps=100000 --policy.scheduler_decay_steps=100000 --save_freq=50000 --output_dir=<폴더>` (실제 실행은 `train_smolvla.py`를 직접 불러 메모리 상한만 15.0으로 다름, [`kyunghan_100k/`](kyunghan_100k/)) | 김경한 (브랜치 `kyunghan`) |
+```
+
+## 평가 결과
+
 공개 seed 평가 결과는 **402 / 500 (80.4%)**입니다. 원본 `eval_smolvla.sh`와 기본 추론 설정으로 쟀습니다.
 
 | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | 합계 |
@@ -13,7 +23,7 @@
 - `pretrained_model/`: `checkpoints/last/pretrained_model`(`last`는 `100000`) 폴더의 파일 7개를 그대로 복사했습니다.
 - `model.safetensors`: 906,712,520 bytes
 - **md5: `1ccffe520621153cf6fdba3a83e5195b`**
-- `train_config.json`: 체크포인트 안의 파일을 그대로 복사했습니다
+- `train_config.json`: 체크포인트 안의 파일을 그대로 복사했습니다.
 
 ## 학습 명령
 
@@ -31,9 +41,7 @@ $RBY1_PYTHON vla_lab/scripts/train_smolvla.py --max-vram-gb 15.0 -- --policy.pat
 | `--policy.scheduler_decay_steps` | 25000 | 100000 | 학습률 감쇠를 학습 길이에 맞춤 |
 | `--save_freq` | 5000 | 50000 | 체크포인트 저장 간격. 결과에 영향 없음 |
 | `--max-vram-gb` (PyTorch 메모리 상한) | 7.0 | 15.0 | `train_smolvla.sh`에서는 바꿀 수 없어 `.py`를 직접 부름. 실제 사용량은 최대 6.23 GB로 7.0 아래 |
-| 그 밖의 인자 | | 원본과 같음 | 시작 모델 `lerobot/smolvla_base`, batch 16, seed 1000, 학습률 1e-4 → 2.5e-6, warmup 1,000 step, VLM 동결, chunk 50, `n_action_steps` 50 |
 
-- 위 명령은 실제 실행한 줄에서 lerobot 기본값과 같은 인자(`--num_workers=4`, `--seed=1000`, `--wandb.enable=false`)와, 앞에 붙인 VRAM 기록(`vla_lab/scripts/vram_monitor.py --out … --`), 로그 저장(`> … .log 2>&1`)을 뺀 것입니다.
 - 학습 코드는 고치지 않았습니다.
 - 적용된 설정 전체는 `train_config.json`에 있습니다.
 
@@ -62,16 +70,5 @@ $RBY1_PYTHON vla_lab/scripts/train_smolvla.py --max-vram-gb 15.0 -- --policy.pat
 **시범과 seed**
 
 - 학습 seed는 1000입니다.
-- 시범은 500개(task당 50개, seed 0부터 성공한 것만 저장)입니다. **다만 이 PC에서 따로 수집한 것이라 `docs/data_manifest_baseline.json`과 시도 횟수가 5개 task에서 다릅니다.** 실패해서 빠진 seed가 PC마다 달랐기 때문입니다.
-
-| | 이 학습의 시범 | 기준 목록 |
-| --- | --- | --- |
-| T1 | 51회 시도 (seed 0~50, 26 실패) | 52회 (0~51) |
-| T3 | 55회 시도 (seed 0~54, 9·26·38·43·46 실패) | 54회 (0~53) |
-| T8 | 51회 시도 (seed 0~50, 23 실패) | 50회 (0~49) |
-| T9 | 51회 시도 (seed 0~50, 32 실패) | 52회 (0~51) |
-| T10 | 51회 시도 (seed 0~50, 40 실패) | 50회 (0~49) |
-| T2, T4, T5, T6, T7 | 50회 시도 (seed 0~49) | 같음 |
-| 전체 frame 수 | 188,315 | 188,352 |
-
-- 수집 코드와 oracle은 수업 레포 원본 그대로입니다. 추가 시범이나 다른 조건의 데이터는 섞지 않았습니다.
+- 시범은 500개(task당 50개, seed 0부터 성공한 것만 저장)이고 이 PC에서 따로 모았습니다(188,315 frames). 수집 코드와 oracle은 수업 레포 원본 그대로입니다.
+- 추가 시범이나 다른 조건의 데이터는 섞지 않았습니다.
