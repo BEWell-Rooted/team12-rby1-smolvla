@@ -1,0 +1,18 @@
+{
+  "task": "T7",
+  "instruction": "Open the top layer of the drawer and put the bowl inside.",
+  "policy_path": "/home/hg/tp_smolvla/ckpt_W_graspweight3_100k/pretrained_model",
+  "episodes": 50,
+  "successes": 23,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 1254,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 265.7,
+  "videos": {
+    "success": "T7_success_seed100005.mp4",
+    "failure": "T7_failure_seed100000.mp4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "task": "T5",
+  "instruction": "Open the microwave.",
+  "policy_path": "/home/hyounggeun/vla_lab_runs/ckpt_W_graspweight3_100k/pretrained_model",
+  "episodes": 50,
+  "successes": 46,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 812,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 345.2,
+  "videos": {
+    "success": "T5_success_seed100002.mp4",
+    "failure": "T5_failure_seed100000.mp4"
+  }
+}

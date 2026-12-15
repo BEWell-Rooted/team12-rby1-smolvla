@@ -1,0 +1,3502 @@
+[
+{
+"task": "T1",
+"seed": 100000,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100001,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100002,
+"success": false,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100003,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100004,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100005,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100006,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100007,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100008,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100009,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100010,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100011,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100012,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100013,
+"success": false,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100014,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100015,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100016,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100017,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100018,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100019,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100020,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100021,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100022,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100023,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100024,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100025,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100026,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100027,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100028,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100029,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100030,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100031,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100032,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100033,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100034,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100035,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100036,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100037,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100038,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100039,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100040,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100041,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100042,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100043,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100044,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100045,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100046,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100047,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100048,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T1",
+"seed": 100049,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100000,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100001,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100002,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100003,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100004,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100005,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100006,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100007,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100008,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100009,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100010,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100011,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100012,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100013,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100014,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100015,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100016,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100017,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100018,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100019,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100020,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100021,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100022,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100023,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100024,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100025,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100026,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100027,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100028,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100029,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100030,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100031,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100032,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100033,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100034,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100035,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100036,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100037,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100038,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100039,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100040,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100041,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100042,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100043,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100044,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100045,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100046,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100047,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100048,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T2",
+"seed": 100049,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100000,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100001,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100002,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100003,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100004,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100005,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100006,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100007,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100008,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100009,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100010,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100011,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100012,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100013,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100014,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100015,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100016,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100017,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100018,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100019,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100020,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100021,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100022,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100023,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100024,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100025,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100026,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100027,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100028,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100029,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100030,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100031,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100032,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100033,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100034,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100035,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100036,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100037,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100038,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100039,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100040,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100041,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100042,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100043,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100044,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100045,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100046,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100047,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100048,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T3",
+"seed": 100049,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100000,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100001,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100002,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100003,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100004,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100005,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100006,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100007,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100008,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100009,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100010,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100011,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100012,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100013,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100014,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100015,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100016,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100017,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100018,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100019,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100020,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100021,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100022,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100023,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100024,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100025,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100026,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100027,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100028,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100029,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100030,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100031,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100032,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100033,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100034,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100035,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100036,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100037,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100038,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100039,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100040,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100041,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100042,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100043,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100044,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100045,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100046,
+"success": false,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100047,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100048,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T4",
+"seed": 100049,
+"success": true,
+"machine": "spark1",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100000,
+"success": false,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100001,
+"success": false,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100002,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100003,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100004,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100005,
+"success": false,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100006,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100007,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100008,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100009,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100010,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100011,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100012,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100013,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100014,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100015,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100016,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100017,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100018,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100019,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100020,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100021,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100022,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100023,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100024,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100025,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100026,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100027,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100028,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100029,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100030,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100031,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100032,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100033,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100034,
+"success": false,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100035,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100036,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100037,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100038,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100039,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100040,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100041,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100042,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100043,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100044,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100045,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100046,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100047,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100048,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T5",
+"seed": 100049,
+"success": true,
+"machine": "spark2",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100000,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100001,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100002,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100003,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100004,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100005,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100006,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100007,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100008,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100009,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100010,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100011,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100012,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100013,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100014,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100015,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100016,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100017,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100018,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100019,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100020,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100021,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100022,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100023,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100024,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100025,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100026,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100027,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100028,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100029,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100030,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100031,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100032,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100033,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100034,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100035,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100036,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100037,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100038,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100039,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100040,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100041,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100042,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100043,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100044,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100045,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100046,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100047,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100048,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T6",
+"seed": 100049,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100000,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100001,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100002,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100003,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100004,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100005,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100006,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100007,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100008,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100009,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100010,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100011,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100012,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100013,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100014,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100015,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100016,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100017,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100018,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100019,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100020,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100021,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100022,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100023,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100024,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100025,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100026,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100027,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100028,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100029,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100030,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100031,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100032,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100033,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100034,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100035,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100036,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100037,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100038,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100039,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100040,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100041,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100042,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100043,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100044,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100045,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100046,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100047,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100048,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T7",
+"seed": 100049,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100000,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100001,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100002,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100003,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100004,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100005,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100006,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100007,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100008,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100009,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100010,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100011,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100012,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100013,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100014,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100015,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100016,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100017,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100018,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100019,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100020,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100021,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100022,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100023,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100024,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100025,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100026,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100027,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100028,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100029,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100030,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100031,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100032,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100033,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100034,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100035,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100036,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100037,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100038,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100039,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100040,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100041,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100042,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100043,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100044,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100045,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100046,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100047,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100048,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T8",
+"seed": 100049,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100000,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100001,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100002,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100003,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100004,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100005,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100006,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100007,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100008,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100009,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100010,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100011,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100012,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100013,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100014,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100015,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100016,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100017,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100018,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100019,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100020,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100021,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100022,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100023,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100024,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100025,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100026,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100027,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100028,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100029,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100030,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100031,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100032,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100033,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100034,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100035,
+"success": false,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100036,
+"success": true,
+"machine": "spark3",
+"run": "sequential"
+},
+{
+"task": "T9",
+"seed": 100037,
+"success": true,
+"machine": "spark2",
+"run": "seed_split_100034_100041"
+},
+{
+"task": "T9",
+"seed": 100038,
+"success": true,
+"machine": "spark2",
+"run": "seed_split_100034_100041"
+},
+{
+"task": "T9",
+"seed": 100039,
+"success": true,
+"machine": "spark2",
+"run": "seed_split_100034_100041"
+},
+{
+"task": "T9",
+"seed": 100040,
+"success": false,
+"machine": "spark2",
+"run": "seed_split_100034_100041"
+},
+{
+"task": "T9",
+"seed": 100041,
+"success": true,
+"machine": "spark2",
+"run": "seed_split_100034_100041"
+},
+{
+"task": "T9",
+"seed": 100042,
+"success": true,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100043,
+"success": true,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100044,
+"success": true,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100045,
+"success": false,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100046,
+"success": false,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100047,
+"success": true,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100048,
+"success": true,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T9",
+"seed": 100049,
+"success": true,
+"machine": "spark1",
+"run": "seed_split_100042_100049"
+},
+{
+"task": "T10",
+"seed": 100000,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100001,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100002,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100003,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100004,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100005,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100006,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100007,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100008,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100009,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100010,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100011,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100012,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100013,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100014,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100015,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100016,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100017,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100018,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100019,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100020,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100021,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100022,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100023,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100024,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100025,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100026,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100027,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100028,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100029,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100030,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100031,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100032,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100033,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100034,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100035,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100036,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100037,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100038,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100039,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100040,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100041,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100042,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100043,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100044,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100045,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100046,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100047,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100048,
+"success": true,
+"machine": "dell05",
+"run": "sequential"
+},
+{
+"task": "T10",
+"seed": 100049,
+"success": false,
+"machine": "dell05",
+"run": "sequential"
+}
+]

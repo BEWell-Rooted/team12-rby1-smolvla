@@ -1,0 +1,83 @@
+{
+ "model": "W_graspweight3_100k",
+ "md5": "80001f7fc23b54dbf210efe50bd3696a",
+ "total_successes": 387,
+ "total_episodes": 500,
+ "success_rate": 0.774,
+ "tasks": {
+  "T1": {
+   "episodes": 50,
+   "successes": 48,
+   "machines": {
+    "spark2:sequential": 50
+   }
+  },
+  "T2": {
+   "episodes": 50,
+   "successes": 42,
+   "machines": {
+    "spark3:sequential": 50
+   }
+  },
+  "T3": {
+   "episodes": 50,
+   "successes": 27,
+   "machines": {
+    "dell05:sequential": 50
+   }
+  },
+  "T4": {
+   "episodes": 50,
+   "successes": 40,
+   "machines": {
+    "spark1:sequential": 50
+   }
+  },
+  "T5": {
+   "episodes": 50,
+   "successes": 46,
+   "machines": {
+    "spark2:sequential": 50
+   }
+  },
+  "T6": {
+   "episodes": 50,
+   "successes": 50,
+   "machines": {
+    "spark3:sequential": 50
+   }
+  },
+  "T7": {
+   "episodes": 50,
+   "successes": 23,
+   "machines": {
+    "dell05:sequential": 50
+   }
+  },
+  "T8": {
+   "episodes": 50,
+   "successes": 47,
+   "machines": {
+    "spark3:sequential": 50
+   }
+  },
+  "T9": {
+   "episodes": 50,
+   "successes": 31,
+   "machines": {
+    "dell05:sequential": 20,
+    "spark3:sequential": 17,
+    "spark2:seed_split_100034_100041": 5,
+    "spark1:seed_split_100042_100049": 8
+   }
+  },
+  "T10": {
+   "episodes": 50,
+   "successes": 33,
+   "machines": {
+    "dell05:sequential": 50
+   }
+  }
+ },
+ "note": "T1-T8,T10: original eval_smolvla.sh sequential run (first machine to finish 50). T9: sequential runs + seed-split runs (--seeds-dir with a subset of the public seeds) merged, one value per seed."
+}

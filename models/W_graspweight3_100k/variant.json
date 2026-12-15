@@ -1,0 +1,43 @@
+{
+ "grasp_weight": 3.0,
+ "grasp_before": 49,
+ "grasp_after": 10,
+ "foresight_coef": 0.0,
+ "foresight_hidden": 256,
+ "weighted_frac": 0.21829871729527692,
+ "foresight_valid_frac": 0.3825550033978933,
+ "delta_std": [
+  0.40021827816963196,
+  0.15395484864711761,
+  0.34974440932273865,
+  0.38782384991645813,
+  0.43614500761032104,
+  0.2205612063407898,
+  0.23203815519809723,
+  0.8741971254348755,
+  0.37889668345451355,
+  0.7177644968032837,
+  0.4880474805831909,
+  0.4852505922317505,
+  0.3553197383880615,
+  0.5773202180862427
+ ],
+ "dataset_root": "/data1/team12_smolvla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+ "lerobot_args": [
+  "--policy.path=lerobot/smolvla_base",
+  "--policy.device=cuda",
+  "--policy.push_to_hub=false",
+  "--policy.scheduler_decay_steps=100000",
+  "--dataset.repo_id=local/RBY1-T1-T10-Oracle",
+  "--dataset.root=/data1/team12_smolvla/datasets/vla_lab/merged/RBY1-T1-T10-Oracle",
+  "--rename_map={\"observation.images.front\": \"observation.images.camera1\", \"observation.images.left\": \"observation.images.camera2\", \"observation.images.right\": \"observation.images.camera3\"}",
+  "--batch_size=16",
+  "--steps=100000",
+  "--save_freq=10000",
+  "--log_freq=100",
+  "--num_workers=4",
+  "--seed=1000",
+  "--wandb.enable=false",
+  "--output_dir=/data1/team12_smolvla/vla_lab_runs/exp_W_graspweight3_100k"
+ ]
+}

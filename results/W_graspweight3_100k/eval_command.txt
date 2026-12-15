@@ -1,0 +1,17 @@
+# W 파지 프레임 가중 학습 — 387/500 결과(results.json)를 만든 평가 명령
+#
+# 수업 레포 lightwheel_rby1_transfer (Spark: commit 6e869d5, dell05: 6e869d5 + 새 파일만 더한 team12 커밋. 평가 코드 diff 없음)
+# 가중치: model.safetensors md5 80001f7fc23b54dbf210efe50bd3696a (모든 기기에서 같음)
+# 추론 설정 기본값. --horizons, --device 는 쓰지 않았다. 공개 seed 100000~100049.
+
+# 1) T1~T8, T10: task 별로 원본 명령을 돌렸다. 조건마다 50회를 먼저 끝낸 기기의 값을 쓴다.
+#    DGX Spark 1~3호기 (T1·T5 spark2, T2·T6·T8 spark3, T4 spark1)
+./vla_lab/eval_smolvla.sh --policy-path ~/vla_lab_runs/ckpt_W_graspweight3_100k/pretrained_model --output ~/vla_lab_runs/eval_W_graspweight3_100k --tasks <T>
+#    dell05 RTX 3090 (T3·T7·T10)
+CUDA_VISIBLE_DEVICES=<GPU> ./vla_lab/eval_smolvla.sh --policy-path ~/tp_smolvla/ckpt_W_graspweight3_100k/pretrained_model --output ~/tp_smolvla/runs/eval_W_graspweight3_100k_b --tasks <T>
+
+# 2) T9: 한 회에 9~25분이 걸려서, 위의 순차 평가(dell05 seed 100000~, spark3 seed 100000~)에 더해
+#    남은 공개 seed를 나눠 돌렸다. <폴더>/T9.json 에는 {"task": "T9", "seeds": [시작 … 끝]} 만 있다.
+./vla_lab/eval_smolvla.sh --policy-path <ckpt> --output <출력> --tasks T9 --seeds-dir <폴더>   # spark2: 100034~100041, spark1: 100042~100049
+#    seed 마다 dell05 순차 → spark3 순차 → seed 나눠 돈 값 순서로 처음 있는 값 하나를 쓴다 (per_seed.json 의 machine·run).
+#    T9 출처: dell05 순차 20, spark3 순차 17, spark2 나눔 5, spark1 나눔 8.

@@ -12,3 +12,10 @@ results/
   W_graspweight3_100k/
   P_foresight01_100k/
 ```
+
+## 최종 모델 W (`W_graspweight3_100k/`)
+
+- `results.json`: task별 성공 수와 값을 잰 기기. 합계 387/500.
+- `per_seed.json`: (task, seed)마다 성공 여부와 기기, 순차·나눔 여부.
+- `T1`~`T8`, `T10`: 그 task 값을 낸 평가의 `summary.json`과 `episodes.json` 원본.
+- `eval_command.txt`, `machine.txt`: 실제 명령과 기기.

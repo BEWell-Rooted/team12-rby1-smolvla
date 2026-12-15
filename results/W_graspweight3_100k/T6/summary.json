@@ -1,0 +1,18 @@
+{
+  "task": "T6",
+  "instruction": "Turn on the stove.",
+  "policy_path": "/home/hyounggeun/vla_lab_runs/ckpt_W_graspweight3_100k/pretrained_model",
+  "episodes": 50,
+  "successes": 50,
+  "episodes_with_self_contact": 0,
+  "horizon_steps": 428,
+  "seeds": [
+    100000,
+    100049
+  ],
+  "wall_minutes": 315.9,
+  "videos": {
+    "success": "T6_success_seed100000.mp4",
+    "failure": null
+  }
+}
